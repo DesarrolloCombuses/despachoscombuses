@@ -11,17 +11,17 @@
         EXT_VEHICULO_CONDUCTORES_TABLE: 'vehiculo_conductores',
         SONAR_FUNCTION_NAME: 'sonar-dispatch',
         SONAR_CANCEL_FUNCTION_NAME: 'sonar-cancel',
-      ITINERARIES = [
-  {"id": "3385", "grupo": "AEROPUERTO", "nombre": "Aeropuerto-San Diego-Tunel"},
-  {"id": "3387", "grupo": "NUTIBARA", "nombre": "Nutibara-Aeropuerto-Autopista"},
-  {"id": "3394", "grupo": "NUTIBARA", "nombre": "Nutibara-Aeropuerto-Variante Palmas"},
-  {"id": "3395", "grupo": "SANDIEGO", "nombre": "San Diego-Aeropuerto-Variante Palmas"},
-  {"id": "4413", "grupo": "AEROPUERTO", "nombre": "Aeropuerto-Exposiciones"},
-  {"id": "4501", "grupo": "AEROPUERTO", "nombre": "Aeropuerto-autopista-terminalnorte"},
-  {"id": "4502", "grupo": "EXPOSICIONES", "nombre": "Nutibara-exposiciones-tunel-aeropuerto"},
-  {"id": "4503", "grupo": "AEROPUERTO", "nombre": "Aeropuerto-Tunel-Exposiciones-Nutibara"},
-  {"id": "4505", "grupo": "SANDIEGO", "nombre": "Almacentro-Tunel-Aeropuerto"}
-],
+        ITINERARIES: [  // ✅ Corregido: agregado "ITINERARIES:" y comas
+            {"id": "3385", "grupo": "AEROPUERTO", "nombre": "Aeropuerto-San Diego-Tunel"},
+            {"id": "3387", "grupo": "NUTIBARA", "nombre": "Nutibara-Aeropuerto-Autopista"},
+            {"id": "3394", "grupo": "NUTIBARA", "nombre": "Nutibara-Aeropuerto-Variante Palmas"},
+            {"id": "3395", "grupo": "SANDIEGO", "nombre": "San Diego-Aeropuerto-Variante Palmas"},
+            {"id": "4413", "grupo": "AEROPUERTO", "nombre": "Aeropuerto-Exposiciones"},
+            {"id": "4501", "grupo": "AEROPUERTO", "nombre": "Aeropuerto-autopista-terminalnorte"},
+            {"id": "4502", "grupo": "EXPOSICIONES", "nombre": "Nutibara-exposiciones-tunel-aeropuerto"},
+            {"id": "4503", "grupo": "AEROPUERTO", "nombre": "Aeropuerto-Tunel-Exposiciones-Nutibara"},
+            {"id": "4505", "grupo": "SANDIEGO", "nombre": "Almacentro-Tunel-Aeropuerto"}
+        ],
         DISPATCH_PAGE_SIZE: 35,
         MANAGER_SHIFT_PAGE_SIZE: 10
     };
